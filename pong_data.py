@@ -224,7 +224,7 @@ class HumanPlayer(Player):
     def move_manual(self, x: int):
         self.move(x)
 
-
+#
 # ----------------------------------
 # DO NOT MODIFY CODE ABOVE THIS LINE
 # ----------------------------------
